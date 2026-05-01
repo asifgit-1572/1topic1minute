@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1 Topic 4 1 Minute</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- LEFT COLUMN: Main Panel -->
+    <main id="main-panel">
+      <header>
+        <h1>1 Topic <span>4</span> 1 Minute</h1>
+        <p class="tagline">Practice spontaneous speaking</p>
+      </header>
+
+      <div id="https-warning" style="display:none" class="warning-banner">
+        ⚠️ SpeechRecognition requires HTTPS or localhost. Transcription disabled.
+      </div>
+
+      <section id="wheel-section">
+        <div class="wheel-container">
+          <div id="wheel-pointer">▼</div>
+          <canvas id="wheel-canvas" width="400" height="400"></canvas>
+        </div>
+        <button id="spin-btn" class="btn btn-primary">Spin the Wheel</button>
+      </section>
+
+      <section id="topic-display">
+        <p class="section-label">Your Topic:</p>
+        <h2 id="topic-text"></h2>
+        <button id="start-prep-btn" class="btn btn-primary">Start Preparation</button>
+      </section>
+
+      <section id="timer-section">
+        <div id="timer-phase-label"></div>
+        <div id="timer-display">1:00</div>
+        <div id="timer-bar-container"><div id="timer-bar"></div></div>
+      </section>
+
+      <section id="transcript-section">
+        <p class="section-label">Live Transcript</p>
+        <div id="transcript-box">
+          <span class="final"></span><span class="interim"></span>
+        </div>
+      </section>
+
+      <section id="review-section">
+        <h3>Session Complete</h3>
+        <div class="review-content">
+          <div class="transcript-review">
+            <p class="section-label">Transcript</p>
+            <div id="final-transcript"></div>
+          </div>
+          <div id="rating-ui" class="rating-ui">
+            <p class="section-label">How did you do?</p>
+            <div class="stars">
+              <button class="star-btn" data-value="1">★</button>
+              <button class="star-btn" data-value="2">★</button>
+              <button class="star-btn" data-value="3">★</button>
+              <button class="star-btn" data-value="4">★</button>
+              <button class="star-btn" data-value="5">★</button>
+            </div>
+          </div>
+        </div>
+        <div class="review-buttons">
+          <button id="save-session-btn" class="btn btn-primary">Save to History</button>
+          <button id="restart-btn" class="btn btn-secondary">New Topic</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- RIGHT COLUMN: History Panel -->
+    <aside id="history-panel">
+      <h2>History</h2>
+      <div id="history-list"></div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
